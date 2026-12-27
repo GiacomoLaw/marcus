@@ -107,6 +107,40 @@ img {
 	max-width: 100%;
 }
 
+/* Jekyll highlight tags and fenced code blocks */
+.highlight pre {
+	background: #f6f8fa;
+	border: 1px solid #dce2e8;
+	border-radius: .25rem;
+	color: #253243;
+	line-height: 1.6;
+	overflow-x: auto;
+	padding: 1rem;
+	tab-size: 4;
+}
+
+/* Rouge token classes */
+.highlight .c, .highlight .c1, .highlight .cm, .highlight .cp,
+.highlight .cs, .highlight .ch { color: #596775; font-style: italic; }
+
+.highlight .k, .highlight .kc, .highlight .kd, .highlight .kn,
+.highlight .kp, .highlight .kr, .highlight .kt, .highlight .ow {
+	color: #862777;
+	font-weight: bold;
+}
+
+.highlight .nf, .highlight .nc, .highlight .nb, .highlight .nn,
+.highlight .nt { color: #174eaa; }
+
+.highlight .s, .highlight .s1, .highlight .s2, .highlight .sb,
+.highlight .sc, .highlight .sd, .highlight .sh, .highlight .sr,
+.highlight .sx, .highlight .ss { color: #116345; }
+
+.highlight .m, .highlight .mi, .highlight .mf, .highlight .mh,
+.highlight .mo, .highlight .na, .highlight .se, .highlight .si {
+	color: #93420b;
+}
+
 /* ### @media selectors ### */
 
 @media (max-width: 770px) {
